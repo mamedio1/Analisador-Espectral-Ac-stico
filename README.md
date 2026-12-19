@@ -8,6 +8,8 @@
 > **Software livre e de código aberto** para captura, visualização espectral em tempo real e diagnóstico científico de frequências indesejadas em ambientes, equipamentos e músicas.  
 > **Desenvolvido por Robson Araujo**
 
+![Interface do Analisador Espectral Acústico](img/Analisador%20Espectral.png)
+
 ---
 
 ## 📋 Visão Geral
